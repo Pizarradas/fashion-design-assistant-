@@ -30,3 +30,9 @@ Si prefieres servirla en local, ejecuta `python3 -m http.server` dentro de la ca
 - En la versión publicada, las pestañas se cargan como módulo ES (`js/syx-tabs.js`). Aquí se usa `js/syx-tabs.local.js`, porque los navegadores bloquean los módulos abiertos desde `file://`.
 
 El resto es idéntico.
+
+## Derechos
+
+© 2026 José Luis Pizarro. Todos los derechos reservados: no se concede licencia para copiar, modificar ni reutilizar este proyecto.
+
+El material de terceros conserva su licencia: SYX es MIT, y GSAP, Lenis y las fuentes llevan la suya en `vendor/` y `fonts/`. Los productos y las marcas enlazados pertenecen a sus titulares.
